@@ -1,0 +1,18 @@
+# Subtitles for MF_Ghost_S01E06_1080p_HEVC-[HIN-ENG-JAP]-PIKAHD.EU
+
+Language: eng
+Title: PIKAHD.EU
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/e6bafdfe1017d158_eng_0.ass
+Filename: e6bafdfe1017d158_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: PIKAHD.EU
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/ae2f6aba765dbb1f_eng_1.ass
+Filename: ae2f6aba765dbb1f_eng_1.ass
+
+--------------------------------------------------------------------------------
+
